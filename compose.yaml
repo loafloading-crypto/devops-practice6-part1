@@ -1,0 +1,9 @@
+services:
+  app:
+    image: nginx:alpine
+    container_name: devops-practice6-app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+    restart: unless-stopped
